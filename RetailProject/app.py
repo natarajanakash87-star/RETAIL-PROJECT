@@ -14,7 +14,7 @@ st.write("Hadoop MapReduce Based Retail Sales Analysis")
 # Read Hadoop output
 data = []
 
-with open("final_results.txt", "r") as file:
+with open("RetailProject/final_results.txt", "r") as file:
     for line in file:
         product, sales = line.split()
         data.append([product, int(sales)])
